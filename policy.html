@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>True Safety – Privacy Policy, Terms &amp; Legal Protection (EN / HI)</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Inter', system-ui, sans-serif; background: #F8FAFC; }
+  </style>
+</head>
+<body class="min-h-screen py-6 px-4 text-slate-800">
+  <div class="max-w-3xl mx-auto bg-white rounded-3xl shadow-lg border border-slate-200 overflow-hidden">
+    <!-- Header -->
+    <header class="bg-[#0A1F5C] text-white px-6 py-5 flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <h1 class="text-xl font-extrabold">True Safety – Legal Policy &amp; Terms</h1>
+        <p id="subTitle" class="text-xs text-blue-200">Effective Date: December 2026 • Applicable in India</p>
+      </div>
+      <div class="flex bg-white/15 p-1 rounded-2xl">
+        <button type="button" id="btnEn" class="px-4 py-1.5 rounded-xl bg-white text-[#0A1F5C] text-xs font-bold">English</button>
+        <button type="button" id="btnHi" class="px-4 py-1.5 rounded-xl text-white text-xs font-bold">हिन्दी</button>
+      </div>
+    </header>
+
+    <!-- Policy Content -->
+    <main id="policyBody" class="p-6 sm:p-8 space-y-5 text-sm leading-relaxed text-slate-700"></main>
+
+    <!-- Footer Consent Bar -->
+    <footer class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+      <span id="wordCountBadge" class="text-xs font-semibold text-slate-500"></span>
+      <button type="button" id="agreeBtn" class="px-6 py-2.5 rounded-2xl bg-[#0A1F5C] text-white text-xs font-extrabold">I AGREE &amp; ENABLE PROTECTION</button>
+    </footer>
+  </div>
+
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 px-4 py-2.5 rounded-2xl bg-[#0A1F5C] text-white text-xs font-bold shadow-lg"></div>
+
+  <script>
+    const policyEN = `
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">1. Acceptance of Terms &amp; Advisory Nature of Service</h2>
+        <p>By downloading, installing, accessing, or using the True Safety mobile application, website, or related services ("Service"), you ("User") explicitly agree to be bound by these Terms of Service, Privacy Policy, and Legal Disclaimer. If you do not agree with any part of these terms, you must immediately discontinue use of the application and uninstall it from your device. True Safety is strictly an informational and risk-awareness utility designed to assist users with caller identification, community-reported spam indicators, and automated safety warnings. True Safety does not act as a bank, law enforcement agency, telecom operator, financial advisor, or legal authority, and nothing displayed within the application shall be construed as an official government directive, legal certification, or guarantee of safety.</p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">2. No Guarantee of Accuracy &amp; "As-Is" Provision</h2>
+        <p>All caller names, business labels, risk scores, "Safe" tags, "Suspicious" warnings, and "Fraud" classifications provided by True Safety are generated from a combination of user-submitted community reports, automated pattern heuristics, and publicly available or authorized directory metadata. Because phone numbers can be spoofed, reassigned by telecom providers, or newly created by malicious actors, True Safety provides all information strictly on an "AS-IS" and "AS-AVAILABLE" basis without any express or implied warranty of accuracy, completeness, reliability, or timeliness. A "Safe" or "No Reports Found" indicator does not guarantee that a caller is genuine, trustworthy, or free of fraudulent intent. Conversely, a "Suspicious" or "Reported" label reflects community signals and does not constitute a judicial determination of criminal guilt.</p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">3. Limitation of Liability &amp; Zero Financial Responsibility</h2>
+        <p>To the maximum extent permitted under the laws of India, True Safety, its founders, developers, employees, affiliates, and partners shall not be liable for any direct, indirect, incidental, consequential, special, or exemplary damages—including but not limited to financial loss, unauthorized UPI or banking transactions, loss of data, business interruption, emotional distress, or reputational harm—arising out of or in connection with: (a) your decision to answer, ignore, block, or trust any incoming or outgoing call or SMS; (b) any failure or delay in identifying a fraudulent number, link, or message; (c) temporary unavailability of network or offline cache data; or (d) any action taken by third parties. Every financial, personal, and communication decision rests solely with the User. You acknowledge that you must never share One-Time Passwords (OTPs), UPI PINs, ATM PINs, CVV numbers, internet banking passwords, or remote screen-sharing access with any caller.</p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">4. Community Reporting, Intermediary Safe Harbor &amp; Correction ("I Am Safe")</h2>
+        <p>True Safety operates as a technology intermediary under applicable Indian law, including Section 79 of the Information Technology Act, 2000. Community fraud reports represent the independent submissions of individual users and are subject to automated duplicate checks, rate limits, and administrative verification before any confirmed fraud classification is applied. A high volume of unverified reports triggers administrative review rather than automatic permanent labelling. If any individual or business believes their phone number has been inaccurately tagged or misclassified, True Safety provides a dedicated one-click appeal and correction mechanism ("I Am Safe" / Appeal Review). Upon submission of valid verification details, our moderation team reviews and updates the record within a reasonable timeframe. Users agree not to misuse the reporting system to harass, defame, or target innocent individuals or competitors; any such abuse may result in permanent account termination and legal accountability.</p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">5. Privacy Policy, Permissions &amp; DPDP Act Compliance</h2>
+        <p>Your privacy is central to True Safety. In accordance with India's Digital Personal Data Protection (DPDP) Act, 2023, we collect and process only the minimum data strictly necessary to provide caller identification, spam protection, and consented family alerts. True Safety NEVER collects, reads, stores, or transmits your banking passwords, UPI PINs, OTP codes, private photo gallery, or secret call audio recordings. Call screening and SMS filtering run locally on your device wherever technically supported. Permissions such as Phone State, Call Screening, Contacts (only with explicit consent), or Notifications are used solely for their stated safety functions. You may withdraw consent, disable features such as the After-Call Popup or Family Protection, or request complete account and data deletion at any time directly from the Settings menu or by contacting our Grievance Officer.</p>
+      </section>
+
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">7. Statutory Compliance, Grievance Officer &amp; AI Disclaimer</h2>
+        <p>True Safety operates in accordance with Section 79 of the Information Technology Act, 2000 (Intermediary Guidelines), the Digital Personal Data Protection (DPDP) Act, 2023, and applicable telecom regulations of India. Suspected cyber fraud or impersonation incidents (reportable under applicable cybercrime provisions via 1930 / cybercrime.gov.in) may be escalated directly to law enforcement by the user. Automated caller risk alerts and AI-assisted summaries can make mistakes and are strictly advisory. For corrections or takedown requests, contact our Grievance Officer at grievance@truesafety.in (review within 24-48 hours).</p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">6. Third-Party Advertisements, Indemnity &amp; Governing Law</h2>
+        <p>True Safety may display clearly labelled "Sponsored" advertisements via approved advertising partners such as Google AdMob. We do not endorse or guarantee any third-party product, app, or service advertised. You agree to indemnify and hold harmless True Safety and its team from any claims, losses, or legal expenses arising from your misuse of the Service or violation of these Terms. These Terms shall be governed by and construed in accordance with the laws of India, and any disputes shall be subject to the exclusive jurisdiction of the competent courts in India. Before initiating any legal proceeding, users agree to first submit a written grievance to our designated Grievance Officer for amicable resolution within 30 days.</p>
+      </section>
+    `;
+
+    const policyHI = `
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">1. शर्तों की स्वीकृति और सेवा की सलाहकारी प्रकृति</h2>
+        <p>True Safety मोबाइल एप्लिकेशन, वेबसाइट या संबंधित सेवाओं ("सेवा") को डाउनलोड, इंस्टॉल या उपयोग करके आप ("उपयोगकर्ता") स्पष्ट रूप से इन सेवा की शर्तों, गोपनीयता नीति और कानूनी अस्वीकरण (Disclaimer) से सहमत होते हैं। यदि आप इनमें से किसी भी शर्त से सहमत नहीं हैं, तो कृपया तुरंत इस ऐप का उपयोग बंद करें और इसे अपने फोन से हटा दें। True Safety केवल एक सूचनात्मक और जोखिम-जागरूकता उपकरण है, जिसे कॉलर की पहचान, कम्युनिटी द्वारा रिपोर्ट किए गए स्पैम संकेत और स्वचालित सुरक्षा चेतावनियाँ दिखाने के लिए बनाया गया है। True Safety कोई बैंक, पुलिस, सरकारी एजेंसी, टेलीकॉम कंपनी या कानूनी सलाहकार नहीं है, और ऐप में दिखाई जाने वाली किसी भी जानकारी को सरकारी प्रमाण या सुरक्षा की पक्की गारंटी नहीं माना जाएगा।</p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">2. सटीकता की कोई गारंटी नहीं ("जैसा है वैसा ही" आधार)</h2>
+        <p>True Safety द्वारा दिखाए जाने वाले सभी कॉलर नाम, व्यवसाय टैग, जोखिम स्कोर, "Safe" टैग, "Suspicious" चेतावनी और "Fraud" वर्गीकरण उपयोगकर्ताओं की कम्युनिटी रिपोर्ट, स्वचालित पैटर्न जांच और उपलब्ध डायरेक्टरी डेटा पर आधारित होते हैं। चूँकि फोन नंबर स्पूफ (नकली) किए जा सकते हैं या टेलीकॉम कंपनियों द्वारा नए लोगों को जारी किए जा सकते हैं, इसलिए True Safety सभी जानकारी केवल "जैसा है" (AS-IS) और "जैसा उपलब्ध है" (AS-AVAILABLE) के आधार पर प्रदान करता है। किसी नंबर पर "Safe" या "कोई रिपोर्ट नहीं" दिखने का अर्थ यह कतई नहीं है कि कॉल करने वाला व्यक्ति 100% ईमानदार या सुरक्षित है। इसी प्रकार, "संदिग्ध" या "रिपोर्टेड" टैग केवल समुदाय के संकेतों को दर्शाता है और इसे किसी अदालत का फैसला नहीं माना जा सकता।</p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">3. दायित्व की सीमा और शून्य वित्तीय जिम्मेदारी</h2>
+        <p>भारतीय कानून के अंतर्गत अनुमत अधिकतम सीमा तक, True Safety, इसके संस्थापक, डेवलपर्स, कर्मचारी और सहयोगी किसी भी प्रत्यक्ष, अप्रत्यक्ष, आकस्मिक या परिणामी नुकसान—जिसमें वित्तीय हानि, अनधिकृत UPI या बैंक लेनदेन, डेटा हानि, व्यापारिक नुकसान या मानसिक परेशानी शामिल है—के लिए जिम्मेदार नहीं होंगे, जो किसी भी कॉल या SMS को उठाने, ब्लॉक करने, उस पर भरोसा करने, या किसी फ्रॉड नंबर/लिंक की पहचान में देरी होने से उत्पन्न हो। हर वित्तीय और व्यक्तिगत निर्णय की पूरी जिम्मेदारी केवल उपयोगकर्ता की स्वयं की होगी। आप स्वीकार करते हैं कि आप कभी भी किसी भी कॉलर के साथ अपना OTP, UPI PIN, ATM PIN, CVV, बैंक पासवर्ड या स्क्रीन-शेयरिंग एक्सेस साझा नहीं करेंगे।</p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">4. कम्युनिटी रिपोर्टिंग, मध्यस्थ सुरक्षा और गलत रिपोर्ट सुधार ("मैं सही हूँ")</h2>
+        <p>True Safety भारतीय सूचना प्रौद्योगिकी अधिनियम, 2000 की धारा 79 के तहत एक तकनीकी मध्यस्थ (Intermediary) के रूप में कार्य करता है। फ्रॉड रिपोर्ट व्यक्तिगत उपयोगकर्ताओं द्वारा दर्ज की जाती हैं और किसी भी नंबर को पक्का "Verified Fraud" मानने से पहले डुप्लीकेट जांच, रेट-लिमिट और एडमिन समीक्षा से गुज़रना होता है। यदि किसी व्यक्ति या दुकानदार को लगता है कि उसका नंबर गलती से गलत श्रेणी में आ गया है, तो True Safety 1-क्लिक अपील और सुधार प्रणाली ("मैं सही हूँ") प्रदान करता है। सही प्रमाण मिलने पर हमारी टीम उचित समय में रिकॉर्ड को ठीक कर देती है। किसी निर्दोष व्यक्ति को परेशान करने के लिए झूठी रिपोर्ट करना प्रतिबंधित है और ऐसा करने पर अकाउंट बंद किया जा सकता है।</p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">5. गोपनीयता नीति, अनुमतियाँ और DPDP अधिनियम का पालन</h2>
+        <p>आपकी गोपनीयता हमारी प्राथमिकता है। भारत के डिजिटल पर्सनल डेटा प्रोटेक्शन (DPDP) अधिनियम, 2023 के अनुसार हम केवल वही न्यूनतम डेटा लेते हैं जो कॉलर पहचान, स्पैम सुरक्षा और आपकी सहमति से फैमिली अलर्ट भेजने के लिए आवश्यक है। True Safety कभी भी आपके बैंक पासवर्ड, UPI PIN, OTP कोड, निजी फोटो गैलरी या गुप्त कॉल रिकॉर्डिंग को एकत्र, संग्रहीत या बाहर साझा नहीं करता। कॉल स्क्रीनिंग और SMS फिल्टरिंग तकनीकी रूप से संभव होने पर आपके फोन के अंदर (On-Device) ही काम करते हैं। आप सेटिंग्स में जाकर किसी भी समय अपनी सहमति वापस ले सकते हैं, After-Call Popup या Family Protection बंद कर सकते हैं, या अपना पूरा अकाउंट और डेटा डिलीट करने का अनुरोध कर सकते हैं।</p>
+      </section>
+
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">7. प्रमुख कानूनी धाराएँ, शिकायत अधिकारी और एआई (AI) अस्वीकरण</h2>
+        <p>True Safety भारतीय सूचना प्रौद्योगिकी अधिनियम, 2000 की धारा 79 (Intermediary Safe Harbor), डिजिटल पर्सनल डेटा प्रोटेक्शन (DPDP) अधिनियम, 2023 और भारतीय दूरसंचार नियमों के अनुसार कार्य करता है। किसी भी संदिग्ध साइबर ठगी या नकली पहचान के मामले की शिकायत उपयोगकर्ता सीधे हेल्पलाइन 1930 या cybercrime.gov.in पर कर सकते हैं। ध्यान दें: ऐप के स्वचालित संकेत और एआई (AI) से गलती हो सकती है—ये केवल जागरूकता के लिए हैं। गलत टैग हटवाने के लिए हमारे शिकायत अधिकारी (grievance@truesafety.in) से संपर्क करें (24–48 घंटे में समीक्षा)।</p>
+      </section>
+
+      <section class="space-y-2">
+        <h2 class="text-base font-extrabold text-[#0A1F5C]">6. विज्ञापन, क्षतिपूर्ति और लागू कानून</h2>
+        <p>True Safety में Google AdMob जैसे स्वीकृत पार्टनर्स के माध्यम से स्पष्ट रूप से "Sponsored" लेबल वाले विज्ञापन दिखाए जा सकते हैं; हम किसी भी तीसरे पक्ष के विज्ञापन या प्रोडक्ट की गारंटी नहीं देते। आप सेवा के दुरुपयोग या शर्तों के उल्लंघन से उत्पन्न किसी भी दावे से True Safety को मुक्त रखने के लिए सहमत हैं। ये शर्तें भारत के कानूनों द्वारा शासित होंगी और किसी भी विवाद का न्यायिक क्षेत्र केवल भारत की सक्षम अदालतें होंगी। किसी भी कानूनी कार्रवाई से पहले, उपयोगकर्ता 30 दिनों के भीतर समाधान के लिए हमारे शिकायत अधिकारी (Grievance Officer) को लिखित शिकायत भेजने के लिए सहमत हैं।</p>
+      </section>
+    `;
+
+    let currentLang = "en";
+    const bodyEl = document.getElementById("policyBody");
+    const btnEn = document.getElementById("btnEn");
+    const btnHi = document.getElementById("btnHi");
+    const wordCountBadge = document.getElementById("wordCountBadge");
+    const agreeBtn = document.getElementById("agreeBtn");
+
+    function renderPolicy(lang) {
+      currentLang = lang;
+      bodyEl.innerHTML = lang === "en" ? policyEN : policyHI;
+      btnEn.className = lang === "en"
+        ? "px-4 py-1.5 rounded-xl bg-white text-[#0A1F5C] text-xs font-bold"
+        : "px-4 py-1.5 rounded-xl text-white text-xs font-bold";
+      btnHi.className = lang === "hi"
+        ? "px-4 py-1.5 rounded-xl bg-white text-[#0A1F5C] text-xs font-bold"
+        : "px-4 py-1.5 rounded-xl text-white text-xs font-bold";
+      agreeBtn.textContent = lang === "en" ? "I AGREE & ACCEPT" : "मैं सहमत हूँ (I AGREE)";
+      const words = bodyEl.innerText.trim().split(/\s+/).length;
+      wordCountBadge.textContent = lang === "en" ? `Total Words: ${words}` : `कुल शब्द: ${words}`;
+    }
+
+    btnEn.addEventListener("click", () => renderPolicy("en"));
+    btnHi.addEventListener("click", () => renderPolicy("hi"));
+    agreeBtn.addEventListener("click", () => {
+      const t = document.getElementById("toast");
+      t.textContent = currentLang === "en" ? "Policy Accepted!" : "पॉलिसी स्वीकार की गई!";
+      t.classList.remove("hidden");
+      setTimeout(() => t.classList.add("hidden"), 2200);
+    });
+
+    renderPolicy("en");
+  </script>
+</body>
+</html>
