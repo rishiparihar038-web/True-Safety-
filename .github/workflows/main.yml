@@ -25,15 +25,17 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Grant Execute Permission
+        working-directory: "Android app"
         run: chmod +x ./gradlew
 
       - name: Build Debug APK
+        working-directory: "Android app"
         run: ./gradlew assembleDebug
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: TrueSafety-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: "Android app/app/build/outputs/apk/debug/app-debug.apk"
           if-no-files-found: error
 
