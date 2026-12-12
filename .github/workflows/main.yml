@@ -1,5 +1,3 @@
-
-
 name: Build True Safety APK
 on:
 push:
